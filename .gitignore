@@ -1,0 +1,11 @@
+.env
+logs/
+config/
+**/__pycache__/
+*.pyc
+*.joblib
+geocode_cache.json
+dags/script/articles.json
+dags/script/articles_cleaned.json
+pipeline_output_*.json
+pipeline_output_*.csv
